@@ -46,4 +46,5 @@ JS(JavaScript)
 ***
 
 * "Example":http://example.com/ 
-* !http://example.com/image.png!:http://example.com/
+* !http://example.com/displayedImage.png!
+* !http://example.com/linkedImage.png!:http://example.com/
