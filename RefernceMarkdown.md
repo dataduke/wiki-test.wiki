@@ -34,4 +34,5 @@ public static void main(String[] args){
 
 ----
 
-- [Link](http://example.com)
+- <http://example.com>
+- [Example](http://example.com)
