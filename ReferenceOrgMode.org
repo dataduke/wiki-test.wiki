@@ -35,6 +35,6 @@ public class Hello {
 - /interlaced/
 - *bold*
 - =myFunction=
-- [[https://github.com/]] 
-- [[https://github.com/][GitHub]] 
+- [[http://example.com/]] 
+- [[http://example.com/][Example]] 
 - [[Home]]
