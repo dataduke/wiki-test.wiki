@@ -5,9 +5,8 @@
 This is my quote block. Quote something nice here, otherwise there is no point in quoting.
 #+END_QUOTE
 
-1 list one
-2 list two
-
+1. list one
+2. list two
 - list 1
 - list 2
 
