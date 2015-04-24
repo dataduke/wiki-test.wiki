@@ -33,7 +33,12 @@ pre. displayed code
 
 _italic_ or __italic__
 *bold* or **bold**
+-strikethrough-
++underline+
+??citation??
+^superscript^
+~subscript~
 
 ***
 
-AN(AcroNym)
+JS(JavaScript)
