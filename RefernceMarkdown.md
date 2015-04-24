@@ -3,13 +3,22 @@
 ### Heading 3
 #### Heading 4
 
+----
+
 - **bold** or __bold__
 - _italic_ or *italic*
-- Some `code`
+
+----
 
 1. first
 2. second
 3. third
+
+----
+
+Some `code`
+
+----
 
 ```java
 // fenced code block
