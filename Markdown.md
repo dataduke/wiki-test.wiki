@@ -34,3 +34,10 @@ public static void main(String[] args){
 - <http://example.com>
 - [Example](http://example.com)
 - [[Home]]
+
+----
+
+| col A | col B |
+| :- | :-: |
+| cell 1 | cell 2 |
+| cell 3 | cell 4 |
