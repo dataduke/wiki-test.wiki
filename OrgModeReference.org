@@ -21,5 +21,6 @@ This is my quote block. Quote something nice here, otherwise there is no point i
 - /interlaced/
 - *bold*
 - =myFunction=
-
-[[https://github.com/]] 
+- [[https://github.com/]] 
+- [[https://github.com/][GitHub]] 
+- [[Home]]
