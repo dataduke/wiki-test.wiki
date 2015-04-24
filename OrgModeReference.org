@@ -12,12 +12,15 @@ This is my quote block. Quote something nice here, otherwise there is no point i
 - list 2
 
 #+BEGIN_EXAMPLE
-public class Hello {
 /**
 * Hello world
 * @author duke
 * @param args
 */
+public class Hello {
+  /*
+  * multiline
+  */
   public static void main(String[] args) {
     System.out.println("Hello World"); // inline
   }
