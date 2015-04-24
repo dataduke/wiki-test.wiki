@@ -17,6 +17,7 @@ This is my quote block. Quote something nice here, otherwise there is no point i
 |one|two|three|
 |---+---+-----|
 |four|five|six|
+|seven|eight|nine|
 
 - /interlaced/
 - *bold*
