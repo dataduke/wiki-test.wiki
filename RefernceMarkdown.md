@@ -4,7 +4,7 @@
 #### Heading 4
 
 - **bold** or __bold__
-- _italic_ or *italic
+- _italic_ or *italic*
 - Some `code`
 
 1. first
