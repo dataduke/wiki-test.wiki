@@ -34,5 +34,6 @@ pre. displayed code
 _italic_ or __italic__
 *bold* or **bold**
 
-**
-AN(Acronym)
+***
+
+AN(AcroNym)
