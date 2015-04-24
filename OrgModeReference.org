@@ -12,8 +12,8 @@ This is my quote block. Quote something nice here, otherwise there is no point i
 - list 2
 
 #+BEGIN_EXAMPLE
-public Hello {
-  public static void main (Str[] args) {
+public class Hello {
+  public static void main (String[] args) {
     System.out.println("Hello World");
   }
 }
