@@ -1,3 +1,4 @@
+- [[Management]]
 - [[Specification]]
 - [[Java-Stack]]
 - [[.Net-Stack]]
