@@ -13,7 +13,7 @@ This is my quote block. Quote something nice here, otherwise there is no point i
 
 #+BEGIN_EXAMPLE
 public class Hello {
-  public static void main (String[] args) {
+  public static void main(String[] args) {
     System.out.println("Hello World");
   }
 }
