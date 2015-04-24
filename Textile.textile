@@ -42,3 +42,8 @@ _italic_ or __italic__
 ***
 
 JS(JavaScript)
+
+***
+
+* "Example":http://example.com/ 
+* !http://example.com/image.png!:http://example.com/
