@@ -36,6 +36,17 @@ class HomeController < ApplicationController
   end
 end
 
+bc[java]. 
+public class HelloWorld 
+{
+ 
+       public static void main (String[] args)
+       {
+             // Ausgabe Hello World!
+             System.out.println("Hello World!");
+       }
+}
+
 ***
 
 _italic_ or __italic__
