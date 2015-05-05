@@ -29,7 +29,8 @@ bc. code
 
 pre. displayed code
 
-bc[ruby]. class HomeController < ApplicationController 
+bc[ruby]. 
+class HomeController < ApplicationController 
   def index
     @posts = Post.all :order => "created_at DESC"
   end
